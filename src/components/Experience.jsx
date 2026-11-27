@@ -15,15 +15,15 @@ const Experience = () => {
                         <p className='font-light text-lg text-gray-600'>Software Engineer</p>
                         <ul className='text-sm text-gray-600 list-disc pl-5'>
                             <li>Sole owner of Market Maker (MM) infrastructure/reliability/DevOps, Yield Distribution, DEX observability</li>
-                            <li>Re-architected MM infrastructure into a multithreaded trading-engine VM with live config (<strong>Ansible</strong>) for real-time parameter updates without redeployments, shared price feed across strategies to eliminate duplicate computation</li>
-                            <li>Migrated MM from <strong>GCP</strong> to <strong>AWS</strong> & codified in <strong>Terraform</strong>, with 99.9% service availability</li>
-                            <li>Set up alerting & on-call system (<strong>Grafana</strong>, <strong>Rootly</strong>), cutting average incident response time from 10 hrs to 10 min</li>
-                            <li>Migrated data pipeline from <strong>BigQuery</strong> to <strong>ClickHouse Cloud</strong>: ~90% lower query latency, ~$1.5k/month saved</li>
-                            <li>Set up DEX database writer (<strong>Go</strong>) handling 5,000 TPS across <strong>Cloud SQL</strong>, <strong>QuestDB</strong>, <strong>Redis</strong>; optimised p95 latency from 1,000ms to 3ms (warm start)</li>
-                            <li>Built automated yield distribution & fund-splitter service (Cloud Run) that splits yield across markets and pays market makers on-chain daily, ingesting ~860k blocks/day with zero-downtime batching</li>
-                            <li>Fixed phantom-liquidity bug in order-book smart contracts (<strong>Solidity</strong>) by adding a resting-event mechanism</li>
-                            <li>Developed DEX observability suite: real-time dashboards used by leadership, backed by a BFF bridging <strong>Vercel</strong> to private GCP VPCs with multi-tier caching for low-latency <strong>React</strong> clients</li>
-                            <li>Built <strong>GitHub Actions</strong> CI/CD for Docker image promotion & deploys; added bot workflows & AI code-review agents</li>
+                            <li>Re-architected MM infrastructure into a multithreaded trading-engine VM with live config (<strong>Ansible</strong>) for real-time parameter updates without redeployments, reducing duplicate computation</li>
+                            <li>Migrated MM from <strong>GCP</strong> to <strong>AWS</strong> &amp; codified in <strong>Terraform</strong>, with 99.9% service availability</li>
+                            <li>Set up alerting &amp; on-call system (<strong>Grafana</strong>, <strong>Rootly</strong>), cutting incident response time from hours to minutes</li>
+                            <li>Migrated data pipeline from <strong>BigQuery</strong> to <strong>ClickHouse Cloud</strong>: ~90% lower query latency and reduced costs</li>
+                            <li>Set up high-throughput DEX database writer (<strong>Go</strong>) across <strong>Cloud SQL</strong>, <strong>QuestDB</strong>, <strong>Redis</strong>; later optimised p95 latency from ~1s to single-digit milliseconds</li>
+                            <li>Built automated on-chain yield distribution service (Cloud Run) with zero-downtime batch ingestion of blockchain data</li>
+                            <li>Fixed a liquidity-accuracy bug in order-book smart contracts (<strong>Solidity</strong>)</li>
+                            <li>Developed DEX observability suite: real-time dashboards used by leadership, backed by a BFF with multi-tier caching for low-latency <strong>React</strong> clients</li>
+                            <li>Built <strong>GitHub Actions</strong> CI/CD for Docker image promotion &amp; deploys; added bot workflows &amp; AI code-review agents</li>
                         </ul>
                         <span className='absolute -left-[11px] top-10 h-5 w-5 rounded-full bg-[#91be9f]'></span>
                     </div>
